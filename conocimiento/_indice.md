@@ -4,6 +4,7 @@
 
 ## Empresa
 - [Ecosistema Financore](empresa/ecosistema.md): productos, dominios, marcas y el «360».
+- [Decisiones](empresa/decisiones.md): todas las decisiones con fecha; manda la más reciente.
 
 ## Ventas
 - [Clientes, planes y precios](ventas/clientes-planes-precios.md): a quién vendemos, planes, números y partners.
