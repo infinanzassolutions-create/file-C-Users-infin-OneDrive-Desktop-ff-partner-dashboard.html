@@ -20,6 +20,9 @@
 - [Estado a 1-dic](operaciones/estado-1dic.md): producción, 14 temas abiertos y procesos encendidos.
 - [Relevos](operaciones/relevos.md): dónde está cada documento de relevo.
 
+## SEO
+- [Huecos para 2027](seo/huecos-2027.md): competidores, leyes con fuente y 17 temas de artículo por prioridad.
+
 ## Material adaptado
 (Vacío. Aquí irá lo que Daniel vaya pasando.)
 
