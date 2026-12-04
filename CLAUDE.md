@@ -28,6 +28,7 @@ Detalle en `conocimiento/_indice.md`.
 5. Actualizar `conocimiento/_indice.md`.
 
 ## Reglas que se respetan siempre
+- **Usar siempre el Chrome de Daniel**: ahí tiene todo abierto. No pedir conexiones nuevas (Composio, OAuth). Esta sesión en la nube no lo ve, así que lo que haya que mirar en paneles (Search Console, Render, Stripe…) se pide a la sesión de su PC que lo lleve, por ejemplo Web para Search Console.
 - Todo texto a clientes necesita la aprobación de Daniel sobre ese texto exacto. Aquí solo se proponen borradores.
 - Las cifras y las leyes se verifican contra la fuente primaria. Lo que no tiene fuente no se publica.
 - Nada masivo; nada de ofertas ni descuentos; nada de «STOP».
