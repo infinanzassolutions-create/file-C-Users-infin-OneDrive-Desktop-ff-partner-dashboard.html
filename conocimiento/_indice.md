@@ -16,6 +16,7 @@
 - [Reglas operativas](operaciones/reglas-operativas.md): despliegues, accesos y clientes.
 - [Herramientas](operaciones/stack.md): Render, Stripe, RocketDyno, etc.
 - [Skills propias](operaciones/skills-propias.md): las 17 skills de Financore.
+- [Estado a 1-dic](operaciones/estado-1dic.md): producción, 14 temas abiertos y procesos encendidos.
 - [Relevos](operaciones/relevos.md): dónde está cada documento de relevo.
 
 ## Material adaptado
